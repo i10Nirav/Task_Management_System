@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Task_Management/node_modules
+/Task_Management_Api/.vs/TaskManagement.API
+/Task_Management_Api/bin/Debug/net8.0
+/Task_Management_Api/obj
